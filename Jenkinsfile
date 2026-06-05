@@ -2,14 +2,6 @@ pipeline {
     agent any
 
     stages {
-
-        stage('Checkout Code') {
-            steps {
-                git branch: 'main',
-                url: 'https://github.com/shivam5049/shivam-docker-app.git'
-            }
-        }
-
         stage('Build Docker Image') {
             steps {
                 bat 'docker build -t shivam-app:latest .'
